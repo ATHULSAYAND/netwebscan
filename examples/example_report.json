@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "target": "scanme.nmap.org",
+    "timestamp": "2026-01-21T10:30:00",
+    "version": "1.0.0"
+  },
+  "nmap": {
+    "target": "scanme.nmap.org",
+    "profile": "web",
+    "open_ports": [
+      {
+        "port": "80",
+        "state": "open",
+        "service": "http",
+        "version": "Apache httpd 2.4.7"
+      },
+      {
+        "port": "443",
+        "state": "open",
+        "service": "https",
+        "version": "Apache httpd 2.4.7"
+      }
+    ],
+    "os_detection": [
+      "Linux 3.X|4.X"
+    ]
+  },
+  "zap": {
+    "spider": {
+      "urls_found": 15
+    },
+    "alerts": {
+      "total": 5,
+      "risk_summary": {
+        "High": 0,
+        "Medium": 2,
+        "Low": 3,
+        "Informational": 0
+      }
+    }
+  }
+}
